@@ -1,7 +1,6 @@
 # aurevoir 🌙
 
 ![GitHub License](https://img.shields.io/github/license/leolorenzato/aurevoir)
-[![Go Report Card](https://goreportcard.com/badge/github.com/leolorenzato/aurevoir)](https://goreportcard.com/report/github.com/leolorenzato/aurevoir)
 ![GitHub Release](https://img.shields.io/github/v/release/leolorenzato/aurevoir)
 ![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/leolorenzato/aurevoir)
 
