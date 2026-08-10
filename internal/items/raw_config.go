@@ -13,37 +13,43 @@ type RawCfg struct {
 type RawOrderCfg []string
 
 type RawLockCfg struct {
-	Show *bool   `toml:"show"`
-	Icon *string `toml:"icon"`
-	Cmd  *string `toml:"cmd"`
+	Show  *bool   `toml:"show"`
+	Icon  *string `toml:"icon"`
+	Label *string `toml:"label"`
+	Cmd   *string `toml:"cmd"`
 }
 
 type RawShutdownCfg struct {
-	Show *bool   `toml:"show"`
-	Icon *string `toml:"icon"`
-	Cmd  *string `toml:"cmd"`
+	Show  *bool   `toml:"show"`
+	Icon  *string `toml:"icon"`
+	Label *string `toml:"label"`
+	Cmd   *string `toml:"cmd"`
 }
 
 type RawRebootCfg struct {
-	Show *bool   `toml:"show"`
-	Icon *string `toml:"icon"`
-	Cmd  *string `toml:"cmd"`
+	Show  *bool   `toml:"show"`
+	Icon  *string `toml:"icon"`
+	Label *string `toml:"label"`
+	Cmd   *string `toml:"cmd"`
 }
 
 type RawLogoutCfg struct {
-	Show *bool   `toml:"show"`
-	Icon *string `toml:"icon"`
-	Cmd  *string `toml:"cmd"`
+	Show  *bool   `toml:"show"`
+	Icon  *string `toml:"icon"`
+	Label *string `toml:"label"`
+	Cmd   *string `toml:"cmd"`
 }
 
 type RawSuspendCfg struct {
-	Show *bool   `toml:"show"`
-	Icon *string `toml:"icon"`
-	Cmd  *string `toml:"cmd"`
+	Show  *bool   `toml:"show"`
+	Icon  *string `toml:"icon"`
+	Label *string `toml:"label"`
+	Cmd   *string `toml:"cmd"`
 }
 
 type RawHibernateCfg struct {
-	Show *bool   `toml:"show"`
-	Icon *string `toml:"icon"`
-	Cmd  *string `toml:"cmd"`
+	Show  *bool   `toml:"show"`
+	Icon  *string `toml:"icon"`
+	Label *string `toml:"label"`
+	Cmd   *string `toml:"cmd"`
 }
