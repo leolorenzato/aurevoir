@@ -1,0 +1,31 @@
+# Project paths
+project_dir := "~/projects/aurevoir/"
+config_dir := "~/projects/aurevoir/.config/config.toml"
+
+# Binary name
+binary := "aurevoir"
+
+build:
+	cd {{project_dir}} && \
+	mkdir -p {{project_dir}}bin/ && \
+	go build -o {{project_dir}}bin/{{binary}} {{project_dir}}cmd/app
+
+help: build
+	cd {{project_dir}} && \
+	{{project_dir}}bin/{{binary}} --help
+
+version: build
+	cd {{project_dir}} && \
+	{{project_dir}}bin/{{binary}} --version
+
+dry-run-with-config: build
+	cd {{project_dir}} && \
+	{{project_dir}}bin/{{binary}} -c {{config_dir}} --debug --dry-run
+
+dry-run: build
+	cd {{project_dir}} && \
+	{{project_dir}}bin/{{binary}} --debug --dry-run
+
+deploy-local: build
+	cd {{project_dir}} && \
+	sudo cp {{project_dir}}bin/{{binary}} /usr/local/bin

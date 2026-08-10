@@ -4,31 +4,37 @@ order = ["lock", "shutdown", "reboot", "logout", "suspend", "hibernate"]
 [items.lock]
 show = true
 icon = ""
+label = "Lock"
 cmd = "loginctl lock-session"
 
 [items.shutdown]
 show = true
 icon = ""
+label = "Shutdown"
 cmd = "shutdown -h now"
 
 [items.reboot]
 show = true
 icon = ""
+label = "Reboot"
 cmd = "shutdown -r now"
 
 [items.logout]
 show = true
 icon = ""
+label = "Logout"
 cmd = "loginctl terminate-session $XDG_SESSION_ID"
 
 [items.suspend]
 show = true
 icon = ""
+label = "Suspend"
 cmd = "systemctl suspend"
 
 [items.hibernate]
 show = true
 icon = ""
+label = "Hibernate"
 cmd = "systemctl hibernate"
 
 [theme.container]
